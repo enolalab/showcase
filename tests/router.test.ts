@@ -42,4 +42,17 @@ describe('legacy product routes', () => {
     expect(assign).not.toHaveBeenCalled();
     expect(replace).toHaveBeenCalledWith('/');
   });
+
+  it('parses centralized docs routes with and without a page slug', () => {
+    expect(getCurrentRoute('/docs/dotagen')).toEqual({
+      route: 'docs',
+      param: 'dotagen',
+      page: undefined,
+    });
+    expect(getCurrentRoute('/docs/dotagen/cli-reference')).toEqual({
+      route: 'docs',
+      param: 'dotagen',
+      page: 'cli-reference',
+    });
+  });
 });
