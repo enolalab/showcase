@@ -103,6 +103,4 @@ export const PRODUCT_SUMMARIES_VI: Record<string, string> = {
   'grid-screen': 'Công cụ sắp xếp cửa sổ desktop Linux X11 theo vùng trực quan và layout đã lưu.',
   'linear-cli': 'Linear CLI non-interactive thiết kế tối ưu cho workflow của AI agent.',
   sunbeam: 'OMR Vision API tự động chấm bài thi trắc nghiệm từ ảnh chụp hoặc bản quét.',
-  'java-interview-drill': 'Bộ luyện phỏng vấn Java senior có tính giờ, giải thích chi tiết và theo dõi tiến độ.',
-  'java-core-lts': 'Ôn tập Java Core chuyên sâu qua các bản LTS (8, 11, 17, 21): 123 bài hướng dẫn và 233 bài tập chấm điểm.',
 };

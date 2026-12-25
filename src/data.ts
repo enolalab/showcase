@@ -24,8 +24,6 @@ const officialProductIds = [
   'grid-screen',
   'linear-cli',
   'sunbeam',
-  'java-interview-drill',
-  'java-core-lts',
 ] as const;
 const officialProductIdSet = new Set<string>(officialProductIds);
 

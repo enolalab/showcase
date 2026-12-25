@@ -18,7 +18,7 @@ Use `npm run dev` for visual verification. `npm test` validates registry parsing
 ## Updating registry metadata
 
 1. Edit the relevant entry in `public/registry.json`.
-2. Keep the catalogue at exactly these IDs: `dotagen`, `sunset`, `grid-screen`, `linear-cli`, `sunbeam`, and `java-interview-drill`.
+2. Keep the catalogue at exactly these IDs: `dotagen`, `sunset`, `grid-screen`, `linear-cli`, and `sunbeam`.
 3. Preserve each stable `id` and the existing JSON field shape.
 4. Keep `docsUrl`, `repoUrl`, and every non-null `releaseUrl` as verified HTTPS links to official product sources.
 5. Keep `summary`, `status`, `category`, and `techStack` consistent with current official documentation, source repositories, or release notes.

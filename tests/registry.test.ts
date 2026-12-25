@@ -56,30 +56,6 @@ const products = [
     techStack: ['Java', 'Spring Boot', 'OpenCV'],
     featured: false,
   },
-  {
-    ...product,
-    id: 'java-interview-drill',
-    name: 'Java Interview Drill',
-    summary: 'A focused senior-level Java interview practice drill with timed questions, explanations, and progress tracking.',
-    docsUrl: 'https://enolalab.com/java-interview-drill.html',
-    repoUrl: 'https://github.com/enolalab/showcase',
-    releaseUrl: null,
-    category: 'developer-tools',
-    techStack: ['HTML', 'CSS', 'JavaScript'],
-    featured: true,
-  },
-  {
-    ...product,
-    id: 'java-core-lts',
-    name: 'Java Core LTS Mastery',
-    summary: 'Master Java Core fundamentals across LTS versions (8, 11, 17, 21) with structured tutorials and practical drills.',
-    docsUrl: 'https://enolalab.com/java-core-lts.html',
-    repoUrl: 'https://github.com/enolalab/showcase',
-    releaseUrl: null,
-    category: 'developer-tools',
-    techStack: ['Java', 'HTML', 'CSS', 'JavaScript'],
-    featured: false,
-  },
 ];
 
 const officialProductIds = [
@@ -88,8 +64,6 @@ const officialProductIds = [
   'grid-screen',
   'linear-cli',
   'sunbeam',
-  'java-interview-drill',
-  'java-core-lts',
 ];
 
 const registryInput = (products: unknown[]) => ({
@@ -104,10 +78,6 @@ describe('parseRegistry', () => {
     expect(getProductById(registry, 'dotagen')).toMatchObject({
       id: 'dotagen',
       docsUrl: product.docsUrl,
-    });
-    expect(getProductById(registry, 'java-interview-drill')).toMatchObject({
-      docsUrl: 'https://enolalab.com/java-interview-drill.html',
-      featured: true,
     });
   });
 
